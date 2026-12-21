@@ -5,6 +5,7 @@ def index(request):
     notas = Nota.objects.count()
     return HttpResponse(
         f"<h1>Notas</h1><p>Total de notas: {notas}</p>"
-        f"<footer><p>Desarrollado por: Tu Nombre</p></footer>"
+        f"<footer><p>Notas Colab 2026</p></footer>"
+        
     )
     
