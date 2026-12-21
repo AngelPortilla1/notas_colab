@@ -6,5 +6,6 @@ def index(request):
     return HttpResponse(
         f"<h1>Notas</h1><p>Total de notas: {notas}</p>"
         f"<footer><p>Desarrollado por: Tu Nombre</p></footer>"
+        f"<p>Mensaje debug</p>"
     )
     
