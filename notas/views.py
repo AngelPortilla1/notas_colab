@@ -1,3 +1,10 @@
-from django.shortcuts import render
+from django.shortcuts import HttpResponse
+from notas.models import Nota
 
-# Create your views here.
+def index(request):
+    notas = Nota.objects.count()
+    return HttpResponse(
+        f"<h1>Notas</h1><p>Total de notas: {notas}</p>"
+        f"<footer><p>Desarrollado por: Tu Nombre</p></footer>"
+    )
+    
